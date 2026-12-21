@@ -216,6 +216,17 @@ How to score:
   "N/A", "marketing", "online") or missing, use Unknown. Never guess a source.
   - If a post carries an Instantly campaign line, Source = Cold outbound, even when the prospect
     wrote something else. Write the prospect's own answer and the conflict in Evidence.
+  - Read the post's UTM line (Campaign | Medium | Source). An ad tag (Medium `paid` or
+    `paid_social`) decides the source: Source `meta` = Meta ads, `google` = Google/YouTube ads,
+    `linkedin` = LinkedIn ads. A `chatgpt.com` source with no paid medium = Website and SEO.
+  - Instagram, Facebook, TikTok, X or YouTube named as the source with **no ad tag** in the UTM
+    line = **Organic social** (Duvenson, 2026-12-21). Facebook *groups* stay Community or user group.
+  - A Meta lead-form lead that the outbound team called and booked ("Meta Outbound", "Facebook
+    Lead", or a name that matches a "New Facebook lead" post in #outbound) = Meta ads, not Cold
+    outbound.
+  - "Email", "emailed me" or "you emailed me" = Cold outbound (the BDR team's cold email).
+  - Existing customers ("already a customer", "existing client", "already have Gaya") are not
+    marketing demos: Source = Unknown, and write "existing customer" in Evidence.
 - Set Rubric to Pass, Fail or Unknown. Unknown is not Pass.
 - Record the estimated premium on every qualified lead. Rank qualified leads by premium, and
   judge channels by the premium of the leads they bring, not only the count.
